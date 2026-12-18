@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cartas de Magic en venta</title>
+<meta name="description" content="Catálogo de cartas de Magic: The Gathering en venta, con precio y consulta por WhatsApp.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>Cartas de Magic en venta</h1>
+  <p class="sub">629 cartas · actualizado el 2026-12-18</p>
+  <p class="notice">Precios en dólares. Podés pagar en pesos al
+    <a href="https://dolarhoy.com/" target="_blank" rel="noopener">dólar blue venta de dolarhoy.com</a>
+    del día del pago.</p>
+</header>
+
+<nav class="tabs" aria-label="Secciones">
+  <button type="button" class="tab" data-tab="cartas" aria-selected="true">Cartas</button>
+  <button type="button" class="tab" data-tab="accesorios" aria-selected="false" hidden>Accesorios</button>
+</nav>
+
+<main>
+  <section id="cartas" class="panel">
+    <form class="filters" role="search" onsubmit="return false">
+      <input id="q" type="search" placeholder="Buscar carta o edición" autocomplete="off" aria-label="Buscar carta o edición">
+      <details class="more">
+        <summary>Filtros</summary>
+        <div class="grid">
+          <label>Color
+            <select id="color">
+              <option value="">Todos</option>
+              <option value="W">Blanco</option>
+              <option value="U">Azul</option>
+              <option value="B">Negro</option>
+              <option value="R">Rojo</option>
+              <option value="G">Verde</option>
+              <option value="M">Multicolor</option>
+              <option value="C">Incoloro</option>
+            </select>
+          </label>
+          <label>Rareza
+            <select id="rarity">
+              <option value="">Todas</option>
+              <option value="mythic">Mítica</option>
+              <option value="rare">Rara</option>
+              <option value="uncommon">Infrecuente</option>
+              <option value="common">Común</option>
+              <option value="special">Especial</option>
+              <option value="bonus">Bonus</option>
+            </select>
+          </label>
+          <label>Terminación
+            <select id="finish">
+              <option value="">Todas</option>
+              <option value="normal">Normal</option>
+              <option value="foil">Foil</option>
+              <option value="etched">Etched</option>
+            </select>
+          </label>
+          <label>Edición
+            <select id="set"><option value="">Todas</option></select>
+          </label>
+          <label>Desde USD
+            <input id="min" type="number" inputmode="decimal" min="0" step="1">
+          </label>
+          <label>Hasta USD
+            <input id="max" type="number" inputmode="decimal" min="0" step="1">
+          </label>
+        </div>
+      </details>
+      <label class="sort">Ordenar
+        <select id="sort">
+          <option value="price-desc">Mayor precio</option>
+          <option value="price-asc">Menor precio</option>
+          <option value="name">Nombre</option>
+        </select>
+      </label>
+    </form>
+    <p id="count" class="count" aria-live="polite"></p>
+    <ul id="cards" class="cards"></ul>
+    <button id="more" type="button" class="load-more" hidden>Ver más</button>
+  </section>
+
+  <section id="accesorios" class="panel" hidden>
+    <ul id="accessories" class="accessories"></ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Imágenes de cartas: <a href="https://scryfall.com" target="_blank" rel="noopener">Scryfall</a>.
+    Magic: The Gathering es marca de Wizards of the Coast. Este sitio no está afiliado a Wizards.</p>
+</footer>
+
+<script src="catalog.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
