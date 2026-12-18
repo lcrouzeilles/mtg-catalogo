@@ -88,9 +88,8 @@ a { color: var(--accent); }
 .card .img {
   position: relative; display: block; width: 100%; aspect-ratio: 488 / 680; background: var(--border);
 }
-/* Foil y etched: Scryfall no tiene imagen propia, así que se marca con brillo y etiqueta. El
-   brillo es translúcido (no tapa el texto de la carta) y la etiqueta va arriba, lejos del
-   artista y el copyright. */
+/* Foil y etched: Scryfall no tiene imagen propia, así que se marcan con un brillo translúcido
+   (no tapa el texto de la carta, el artista ni el copyright). */
 .card .img.shine::after {
   content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: 4.75% / 3.5%;
   background: linear-gradient(115deg,
@@ -99,13 +98,6 @@ a { color: var(--accent); }
   mix-blend-mode: color-dodge;
 }
 .card .img.etched::after { mix-blend-mode: soft-light; }
-.card .badge {
-  position: absolute; top: 6px; right: 6px; z-index: 1;
-  font-size: .7rem; font-weight: 800; letter-spacing: .06em; color: #fff;
-  padding: 2px 8px; border-radius: 999px;
-  background: linear-gradient(90deg, #ff3d9a, #ffb800, #19d6a0, #2f8bff, #a24bff);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, .45); text-shadow: 0 1px 1px rgba(0, 0, 0, .5);
-}
 .card:has(.shine) { border-color: var(--foil); }
 .card img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .card .noimg { display: flex; align-items: center; justify-content: center; height: 100%; color: var(--muted); font-size: .8rem; padding: 8px; text-align: center; }
