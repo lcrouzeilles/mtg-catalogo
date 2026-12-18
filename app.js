@@ -97,7 +97,8 @@
 
   function renderCard(c) {
     var li = el("li", "card");
-    var box = el("div", "img");
+    // Scryfall usa la misma imagen para normal y foil: el brillo y la etiqueta los distinguen.
+    var box = el("div", c.finish === "normal" ? "img" : "img shine " + c.finish);
     if (c.image) {
       var img = document.createElement("img");
       img.src = c.image;
@@ -108,6 +109,7 @@
     } else {
       box.appendChild(el("div", "noimg", c.name));
     }
+    if (c.finish !== "normal") box.appendChild(el("span", "badge", (FINISH[c.finish] || c.finish).toUpperCase()));
     li.appendChild(box);
 
     var body = el("div", "body");
