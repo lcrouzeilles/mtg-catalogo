@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-18",
+ "generated_on": "2027-01-01",
  "currency": "USD",
  "whatsapp": null,
  "pesos_notice_url": "https://dolarhoy.com/",
@@ -22,6 +22,23 @@
    "currency": "USD"
   },
   {
+   "name": "Academy Ruins",
+   "set_code": "2XM",
+   "set_name": "Double Masters",
+   "collector_number": "369",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Legendary Land",
+   "image": "https://cards.scryfall.io/normal/front/6/9/69e55604-56da-44b5-aa78-f5de76ce9d20.jpg?1783930065",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 2399,
+   "currency": "USD"
+  },
+  {
    "name": "Ad Nauseam",
    "set_code": "2XM",
    "set_name": "Double Masters",
@@ -35,7 +52,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1299,
+   "price_cents": 1399,
    "currency": "USD"
   },
   {
@@ -52,7 +69,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2999,
+   "price_cents": 3299,
    "currency": "USD"
   },
   {
@@ -69,7 +86,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2799,
+   "price_cents": 3299,
    "currency": "USD"
   },
   {
@@ -86,7 +103,41 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1499,
+   "price_cents": 1599,
+   "currency": "USD"
+  },
+  {
+   "name": "Ancient Tomb",
+   "set_code": "UMA",
+   "set_name": "Ultimate Masters",
+   "collector_number": "236",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 15999,
+   "currency": "USD"
+  },
+  {
+   "name": "Anguished Unmaking",
+   "set_code": "PSOI",
+   "set_name": "Shadows over Innistrad Promos",
+   "collector_number": "242",
+   "rarity": "rare",
+   "colors": "WB",
+   "type_line": "Instant",
+   "image": "https://cards.scryfall.io/normal/front/f/a/fa7a04aa-fd0b-4777-bdfb-8419fee3fbf3.jpg?1783937647",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 2099,
    "currency": "USD"
   },
   {
@@ -107,23 +158,6 @@
    "currency": "USD"
   },
   {
-   "name": "Apex Altisaur",
-   "set_code": "C19",
-   "set_name": "Commander 2019",
-   "collector_number": "31",
-   "rarity": "rare",
-   "colors": "G",
-   "type_line": "Creature — Dinosaur",
-   "image": "https://cards.scryfall.io/normal/front/5/f/5f8b022e-3e7a-40e6-99a0-53e5adbdafc5.jpg?1783932803",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 1499,
-   "currency": "USD"
-  },
-  {
    "name": "Arcane Signet",
    "set_code": "SLD",
    "set_name": "Secret Lair Drop",
@@ -137,7 +171,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1899,
+   "price_cents": 1999,
    "currency": "USD"
   },
   {
@@ -154,24 +188,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 4499,
+   "price_cents": 4799,
    "currency": "USD"
   },
   {
-   "name": "Avacyn, Angel of Hope",
-   "set_code": "2XM",
-   "set_name": "Double Masters",
-   "collector_number": "8",
-   "rarity": "mythic",
-   "colors": "W",
-   "type_line": "Legendary Creature — Angel",
-   "image": "https://cards.scryfall.io/normal/front/a/0/a0519776-3d86-4f7d-9c3b-71c1dfbf7e12.jpg?1783930219",
+   "name": "Aura Shards",
+   "set_code": "PLST",
+   "set_name": "The List",
+   "collector_number": "INV-233",
+   "rarity": "uncommon",
+   "colors": "WG",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/e/e/ee38a29d-20a4-48bb-8116-b62fe9342b84.jpg?1783926572",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 6499,
+   "price_cents": 2199,
    "currency": "USD"
   },
   {
@@ -188,7 +222,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 649,
+   "price_cents": 699,
    "currency": "USD"
   },
   {
@@ -205,7 +239,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 4799,
+   "price_cents": 4999,
    "currency": "USD"
   },
   {
@@ -222,7 +256,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1899,
+   "price_cents": 1999,
+   "currency": "USD"
+  },
+  {
+   "name": "Basalt Monolith",
+   "set_code": "2XM",
+   "set_name": "Double Masters",
+   "collector_number": "232",
+   "rarity": "uncommon",
+   "colors": "",
+   "type_line": "Artifact",
+   "image": "https://cards.scryfall.io/normal/front/f/7/f79de5e7-1545-420c-bfe1-ee2444fca85b.jpg?1783930120",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 699,
    "currency": "USD"
   },
   {
@@ -239,7 +290,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1599,
+   "price_cents": 1499,
    "currency": "USD"
   },
   {
@@ -277,20 +328,20 @@
    "currency": "USD"
   },
   {
-   "name": "Black Market Connections",
-   "set_code": "CLB",
-   "set_name": "Commander Legends: Battle for Baldur's Gate",
-   "collector_number": "620",
-   "rarity": "rare",
-   "colors": "B",
-   "type_line": "Enchantment",
-   "image": "https://cards.scryfall.io/normal/front/8/b/8b28572c-d2ba-4834-8630-3d82202ebb6f.jpg?1783922535",
+   "name": "Blightsteel Colossus",
+   "set_code": "MBS",
+   "set_name": "Mirrodin Besieged",
+   "collector_number": "99",
+   "rarity": "mythic",
+   "colors": "",
+   "type_line": "Artifact Creature — Phyrexian Golem",
+   "image": "https://cards.scryfall.io/normal/front/7/9/7928bb14-7631-4830-a756-26d1ea832ba2.jpg?1797747363",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3299,
+   "price_cents": 5999,
    "currency": "USD"
   },
   {
@@ -307,7 +358,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 499,
+   "price_cents": 599,
    "currency": "USD"
   },
   {
@@ -324,7 +375,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 599,
+   "price_cents": 699,
    "currency": "USD"
   },
   {
@@ -341,7 +392,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2999,
+   "price_cents": 3299,
    "currency": "USD"
   },
   {
@@ -358,24 +409,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3299,
+   "price_cents": 3499,
    "currency": "USD"
   },
   {
-   "name": "Bonus Round",
-   "set_code": "BBD",
-   "set_name": "Battlebond",
-   "collector_number": "56",
+   "name": "Bone Miser",
+   "set_code": "C19",
+   "set_name": "Commander 2019",
+   "collector_number": "15",
    "rarity": "rare",
-   "colors": "R",
-   "type_line": "Sorcery",
-   "image": "https://cards.scryfall.io/normal/front/e/2/e21aa266-4264-4e02-9403-02930e641573.jpg?1783934859",
+   "colors": "B",
+   "type_line": "Creature — Zombie Wizard",
+   "image": "https://cards.scryfall.io/normal/front/a/7/a7fa6901-e74f-448c-9d26-99a692092512.jpg?1783932810",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
-   "quantity": 2,
-   "price_cents": 549,
+   "quantity": 1,
+   "price_cents": 3999,
    "currency": "USD"
   },
   {
@@ -392,7 +443,41 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1499,
+   "price_cents": 1399,
+   "currency": "USD"
+  },
+  {
+   "name": "Buried Alive",
+   "set_code": "PD3",
+   "set_name": "Premium Deck Series: Graveborn",
+   "collector_number": "20",
+   "rarity": "uncommon",
+   "colors": "B",
+   "type_line": "Sorcery",
+   "image": "https://cards.scryfall.io/normal/front/7/0/706d0bdc-1122-4483-b243-3f011ef85598.jpg?1783940874",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 549,
+   "currency": "USD"
+  },
+  {
+   "name": "Cabal Coffers",
+   "set_code": "MH2",
+   "set_name": "Modern Horizons 2",
+   "collector_number": "325",
+   "rarity": "mythic",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/6/c/6cd01460-901c-4d75-bc29-e97ed26afc39.jpg?1783926766",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 5999,
    "currency": "USD"
   },
   {
@@ -409,7 +494,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3499,
+   "price_cents": 3799,
+   "currency": "USD"
+  },
+  {
+   "name": "Cauldron of Souls",
+   "set_code": "C16",
+   "set_name": "Commander 2016",
+   "collector_number": "246",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Artifact",
+   "image": "https://cards.scryfall.io/normal/front/8/a/8a0137d0-d10a-43d4-b174-72ce59d2f2fd.jpg?1783937039",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 1199,
    "currency": "USD"
   },
   {
@@ -444,6 +546,23 @@
    "language": "inglés",
    "quantity": 1,
    "price_cents": 649,
+   "currency": "USD"
+  },
+  {
+   "name": "Comet Storm",
+   "set_code": "MM2",
+   "set_name": "Modern Masters 2015",
+   "collector_number": "111",
+   "rarity": "mythic",
+   "colors": "R",
+   "type_line": "Instant",
+   "image": "https://cards.scryfall.io/normal/front/1/c/1ccfe45e-c00c-48ec-b520-ccbb63cfbecc.jpg?1783938406",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 499,
    "currency": "USD"
   },
   {
@@ -498,20 +617,71 @@
    "currency": "USD"
   },
   {
-   "name": "Counterspell",
-   "set_code": "MP2",
-   "set_name": "Amonkhet Invocations",
-   "collector_number": "10",
-   "rarity": "special",
-   "colors": "U",
-   "type_line": "Instant",
-   "image": "https://cards.scryfall.io/normal/front/3/1/3126d20f-1082-4ebc-b2fa-b12be3ba1bac.jpg?1783936433",
+   "name": "Commander's Sphere",
+   "set_code": "SLD",
+   "set_name": "Secret Lair Drop",
+   "collector_number": "203",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Artifact",
+   "image": "https://cards.scryfall.io/normal/front/1/4/14e4e5a4-dcd0-4565-afcb-42a089f1559a.jpg?1783928568",
    "finish": "foil",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 19999,
+   "price_cents": 899,
+   "currency": "USD"
+  },
+  {
+   "name": "Conjurer's Closet",
+   "set_code": "2XM",
+   "set_name": "Double Masters",
+   "collector_number": "243",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Artifact",
+   "image": "https://cards.scryfall.io/normal/front/3/4/3435fd09-a7a2-475e-a690-3c2011b70024.jpg?1783930115",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 599,
+   "currency": "USD"
+  },
+  {
+   "name": "Consecrated Sphinx",
+   "set_code": "MP2",
+   "set_name": "Amonkhet Invocations",
+   "collector_number": "8",
+   "rarity": "special",
+   "colors": "U",
+   "type_line": "Creature — Sphinx",
+   "image": "https://cards.scryfall.io/normal/front/d/a/da566bc8-6350-481d-99aa-9cea76da2a56.jpg?1783936432",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 17999,
+   "currency": "USD"
+  },
+  {
+   "name": "Counterbalance",
+   "set_code": "MP2",
+   "set_name": "Amonkhet Invocations",
+   "collector_number": "9",
+   "rarity": "special",
+   "colors": "U",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/3/f/3f4a8acd-1d49-4fa7-a88e-83cfe741de89.jpg?1783936432",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 7499,
    "currency": "USD"
   },
   {
@@ -528,41 +698,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 6999,
+   "price_cents": 7999,
    "currency": "USD"
   },
   {
-   "name": "Crypt Incursion",
-   "set_code": "DGM",
-   "set_name": "Dragon's Maze",
-   "collector_number": "23",
+   "name": "Culling the Weak",
+   "set_code": "EXO",
+   "set_name": "Exodus",
+   "collector_number": "55",
    "rarity": "common",
    "colors": "B",
    "type_line": "Instant",
-   "image": "https://cards.scryfall.io/normal/front/c/3/c3b71cc5-0a81-4cab-bae3-49335c04aaaa.jpg?1783940040",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 599,
-   "currency": "USD"
-  },
-  {
-   "name": "Cut Down",
-   "set_code": "DMU",
-   "set_name": "Dominaria United",
-   "collector_number": "432",
-   "rarity": "uncommon",
-   "colors": "B",
-   "type_line": "Instant",
-   "image": "https://cards.scryfall.io/normal/front/c/2/c2fdde82-6c4d-4e34-a15c-9756c834e9a0.jpg?1783921175",
+   "image": "https://cards.scryfall.io/normal/front/5/0/50c33f18-0a5c-4e46-ab0d-6e450915594f.jpg?1783946521",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
-   "quantity": 1,
-   "price_cents": 949,
+   "quantity": 3,
+   "price_cents": 1299,
    "currency": "USD"
   },
   {
@@ -596,7 +749,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 4799,
+   "price_cents": 4499,
    "currency": "USD"
   },
   {
@@ -613,7 +766,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 9499,
+   "price_cents": 8999,
    "currency": "USD"
   },
   {
@@ -630,7 +783,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 499,
+   "price_cents": 549,
    "currency": "USD"
   },
   {
@@ -647,7 +800,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 549,
+   "price_cents": 599,
    "currency": "USD"
   },
   {
@@ -685,20 +838,37 @@
    "currency": "USD"
   },
   {
-   "name": "Deep Gnome Terramancer",
-   "set_code": "CLB",
-   "set_name": "Commander Legends: Battle for Baldur's Gate",
-   "collector_number": "607",
-   "rarity": "rare",
-   "colors": "W",
-   "type_line": "Creature — Gnome Wizard",
-   "image": "https://cards.scryfall.io/normal/front/a/c/ac23a376-4b3a-4316-b3e2-2e25ca2b5e76.jpg?1783922543",
-   "finish": "normal",
+   "name": "Dark Ritual",
+   "set_code": "V13",
+   "set_name": "From the Vault: Twenty",
+   "collector_number": "1",
+   "rarity": "mythic",
+   "colors": "B",
+   "type_line": "Instant",
+   "image": "https://cards.scryfall.io/normal/front/2/6/2672da84-92b0-41a9-afde-5f049aec506e.jpg?1783939882",
+   "finish": "foil",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
    "price_cents": 1399,
+   "currency": "USD"
+  },
+  {
+   "name": "Deep Analysis",
+   "set_code": "F07",
+   "set_name": "Friday Night Magic 2007",
+   "collector_number": "2",
+   "rarity": "rare",
+   "colors": "U",
+   "type_line": "Sorcery",
+   "image": "https://cards.scryfall.io/normal/front/2/2/221921d9-34d8-420a-be5e-6b4468e703fa.jpg?1783943179",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 1699,
    "currency": "USD"
   },
   {
@@ -715,24 +885,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1399,
-   "currency": "USD"
-  },
-  {
-   "name": "Defense Grid",
-   "set_code": "ULG",
-   "set_name": "Urza's Legacy",
-   "collector_number": "125",
-   "rarity": "rare",
-   "colors": "",
-   "type_line": "Artifact",
-   "image": "https://cards.scryfall.io/normal/front/5/c/5c2592c9-7e64-40c1-a9cb-c0994094a1e0.jpg?1783946224",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 1799,
+   "price_cents": 1299,
    "currency": "USD"
   },
   {
@@ -749,7 +902,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2099,
+   "price_cents": 2199,
    "currency": "USD"
   },
   {
@@ -766,7 +919,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 8499,
+   "price_cents": 8999,
    "currency": "USD"
   },
   {
@@ -783,7 +936,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 15999,
+   "price_cents": 17999,
+   "currency": "USD"
+  },
+  {
+   "name": "Diabolic Intent",
+   "set_code": "BBD",
+   "set_name": "Battlebond",
+   "collector_number": "141",
+   "rarity": "rare",
+   "colors": "B",
+   "type_line": "Sorcery",
+   "image": "https://cards.scryfall.io/normal/front/b/5/b58299a8-e674-46de-ae25-c98410e0b445.jpg?1783934825",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 2199,
    "currency": "USD"
   },
   {
@@ -817,7 +987,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 949,
+   "price_cents": 999,
    "currency": "USD"
   },
   {
@@ -834,7 +1004,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3799,
+   "price_cents": 3499,
    "currency": "USD"
   },
   {
@@ -889,23 +1059,6 @@
    "currency": "USD"
   },
   {
-   "name": "Eladamri's Call",
-   "set_code": "MH1",
-   "set_name": "Modern Horizons",
-   "collector_number": "197",
-   "rarity": "rare",
-   "colors": "WG",
-   "type_line": "Instant",
-   "image": "https://cards.scryfall.io/normal/front/e/a/ea751fe2-b64a-4265-8885-a9016b29b5b3.jpg?1783933086",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 1499,
-   "currency": "USD"
-  },
-  {
    "name": "Entomb",
    "set_code": "MP2",
    "set_name": "Amonkhet Invocations",
@@ -923,20 +1076,20 @@
    "currency": "USD"
   },
   {
-   "name": "Esper Sentinel",
-   "set_code": "MH2",
-   "set_name": "Modern Horizons 2",
-   "collector_number": "12",
-   "rarity": "rare",
-   "colors": "W",
-   "type_line": "Artifact Creature — Human Soldier",
-   "image": "https://cards.scryfall.io/normal/front/f/3/f3537373-ef54-4578-9d05-6216420ee349.jpg?1783926893",
+   "name": "Exhume",
+   "set_code": "BRB",
+   "set_name": "Battle Royale Box Set",
+   "collector_number": "24",
+   "rarity": "common",
+   "colors": "B",
+   "type_line": "Sorcery",
+   "image": "https://cards.scryfall.io/normal/front/4/1/41c79afa-8f88-48bd-9122-984327d3e54d.jpg?1783945892",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 7999,
+   "price_cents": 599,
    "currency": "USD"
   },
   {
@@ -953,7 +1106,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 5799,
+   "price_cents": 6499,
    "currency": "USD"
   },
   {
@@ -970,24 +1123,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1599,
-   "currency": "USD"
-  },
-  {
-   "name": "Fabled Passage",
-   "set_code": "M21",
-   "set_name": "Core Set 2021",
-   "collector_number": "386",
-   "rarity": "rare",
-   "colors": "",
-   "type_line": "Land",
-   "image": "https://cards.scryfall.io/normal/front/3/e/3eb5cd32-3e9e-407e-a501-a56793017324.jpg?1783930598",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 1099,
+   "price_cents": 1799,
    "currency": "USD"
   },
   {
@@ -1021,7 +1157,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 4799,
+   "price_cents": 4999,
    "currency": "USD"
   },
   {
@@ -1038,24 +1174,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 899,
+   "price_cents": 999,
    "currency": "USD"
   },
   {
-   "name": "Force of Negation",
-   "set_code": "2X2",
-   "set_name": "Double Masters 2022",
-   "collector_number": "346",
+   "name": "Forsaken City",
+   "set_code": "PLS",
+   "set_name": "Planeshift",
+   "collector_number": "139",
    "rarity": "rare",
-   "colors": "U",
-   "type_line": "Instant",
-   "image": "https://cards.scryfall.io/normal/front/5/3/5396b405-6fa0-43d7-a8f6-f64154e95e98.jpg?1783921774",
-   "finish": "foil",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/6/7/676703fe-bd80-413c-8704-1da5d3248b7e.jpg?1783945598",
+   "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
-   "quantity": 1,
-   "price_cents": 8999,
+   "quantity": 3,
+   "price_cents": 1299,
    "currency": "USD"
   },
   {
@@ -1073,6 +1209,23 @@
    "language": "inglés",
    "quantity": 1,
    "price_cents": 5799,
+   "currency": "USD"
+  },
+  {
+   "name": "Gemstone Mine",
+   "set_code": "TSB",
+   "set_name": "Time Spiral Timeshifted",
+   "collector_number": "119",
+   "rarity": "special",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/2/6/26794aa3-7532-4611-a591-51a51e5f9189.jpg?1783943260",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 699,
    "currency": "USD"
   },
   {
@@ -1106,7 +1259,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 899,
+   "price_cents": 849,
+   "currency": "USD"
+  },
+  {
+   "name": "Ghost Quarter",
+   "set_code": "SLD",
+   "set_name": "Secret Lair Drop",
+   "collector_number": "679",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/3/8/3842bc7d-a37b-44ae-96e5-3ab42c95c4be.jpg?1783923545",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 499,
    "currency": "USD"
   },
   {
@@ -1157,7 +1327,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2299,
+   "price_cents": 2499,
    "currency": "USD"
   },
   {
@@ -1174,41 +1344,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 799,
-   "currency": "USD"
-  },
-  {
-   "name": "Grave Betrayal",
-   "set_code": "RTR",
-   "set_name": "Return to Ravnica",
-   "collector_number": "67",
-   "rarity": "rare",
-   "colors": "B",
-   "type_line": "Enchantment",
-   "image": "https://cards.scryfall.io/normal/front/4/7/47b38c68-8e72-4afc-bb5e-0b40880fdda9.jpg?1783940362",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 499,
-   "currency": "USD"
-  },
-  {
-   "name": "Grave Pact",
-   "set_code": "CM2",
-   "set_name": "Commander Anthology Volume II",
-   "collector_number": "65",
-   "rarity": "rare",
-   "colors": "B",
-   "type_line": "Enchantment",
-   "image": "https://cards.scryfall.io/normal/front/b/8/b88471f6-ccb3-4129-b7a4-62cee65605ef.jpg?1783934757",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 4499,
+   "price_cents": 749,
    "currency": "USD"
   },
   {
@@ -1225,7 +1361,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1399,
+   "price_cents": 1499,
    "currency": "USD"
   },
   {
@@ -1242,7 +1378,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1399,
+   "price_cents": 1299,
    "currency": "USD"
   },
   {
@@ -1280,6 +1416,23 @@
    "currency": "USD"
   },
   {
+   "name": "Hall of the Bandit Lord",
+   "set_code": "SLD",
+   "set_name": "Secret Lair Drop",
+   "collector_number": "427",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Legendary Land",
+   "image": "https://cards.scryfall.io/normal/front/1/b/1b0d75ad-82a9-4145-ba3c-df4a86bd91d7.jpg?1783924010",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 2999,
+   "currency": "USD"
+  },
+  {
    "name": "Hullbreaker Horror",
    "set_code": "VOW",
    "set_name": "Innistrad: Crimson Vow",
@@ -1293,7 +1446,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1499,
+   "price_cents": 1399,
    "currency": "USD"
   },
   {
@@ -1310,24 +1463,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 649,
-   "currency": "USD"
-  },
-  {
-   "name": "Infernal Tutor",
-   "set_code": "J20",
-   "set_name": "Judge Gift Cards 2020",
-   "collector_number": "5",
-   "rarity": "rare",
-   "colors": "B",
-   "type_line": "Sorcery",
-   "image": "https://cards.scryfall.io/normal/front/5/3/531ad3ed-0657-4203-affd-33915ba363ac.jpg?1783931609",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 549,
+   "price_cents": 599,
    "currency": "USD"
   },
   {
@@ -1344,7 +1480,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3799,
+   "price_cents": 3999,
    "currency": "USD"
   },
   {
@@ -1361,7 +1497,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2499,
+   "price_cents": 2799,
    "currency": "USD"
   },
   {
@@ -1395,7 +1531,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1499,
+   "price_cents": 1399,
    "currency": "USD"
   },
   {
@@ -1412,7 +1548,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 549,
+   "price_cents": 499,
    "currency": "USD"
   },
   {
@@ -1429,7 +1565,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 749,
+   "price_cents": 849,
    "currency": "USD"
   },
   {
@@ -1463,7 +1599,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1599,
+   "price_cents": 1799,
    "currency": "USD"
   },
   {
@@ -1484,23 +1620,6 @@
    "currency": "USD"
   },
   {
-   "name": "Liliana, Untouched by Death",
-   "set_code": "PS18",
-   "set_name": "San Diego Comic-Con 2018",
-   "collector_number": "106",
-   "rarity": "mythic",
-   "colors": "B",
-   "type_line": "Legendary Planeswalker — Liliana",
-   "image": "https://cards.scryfall.io/normal/front/4/0/40c1be71-0719-4bf1-b0b6-dcb07e7c48e7.jpg?1783934359",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 7999,
-   "currency": "USD"
-  },
-  {
    "name": "Living Death",
    "set_code": "V14",
    "set_name": "From the Vault: Annihilation",
@@ -1514,24 +1633,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1299,
-   "currency": "USD"
-  },
-  {
-   "name": "Lolth, Spider Queen",
-   "set_code": "AFR",
-   "set_name": "Adventures in the Forgotten Realms",
-   "collector_number": "284",
-   "rarity": "mythic",
-   "colors": "B",
-   "type_line": "Legendary Planeswalker — Lolth",
-   "image": "https://cards.scryfall.io/normal/front/d/0/d00e1624-06f6-4377-96a4-842adfa78778.jpg?1783926423",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 999,
+   "price_cents": 1399,
    "currency": "USD"
   },
   {
@@ -1548,7 +1650,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1099,
+   "price_cents": 1299,
    "currency": "USD"
   },
   {
@@ -1565,7 +1667,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 949,
+   "price_cents": 1099,
    "currency": "USD"
   },
   {
@@ -1616,7 +1718,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 14999,
+   "price_cents": 15999,
    "currency": "USD"
   },
   {
@@ -1654,20 +1756,20 @@
    "currency": "USD"
   },
   {
-   "name": "Mental Misstep",
-   "set_code": "NPH",
-   "set_name": "New Phyrexia",
-   "collector_number": "38",
-   "rarity": "uncommon",
-   "colors": "U",
-   "type_line": "Instant",
-   "image": "https://cards.scryfall.io/normal/front/6/1/61e9c6df-1c84-4eab-9076-a4feb6347c10.jpg?1783941319",
+   "name": "Miirym, Sentinel Wyrm",
+   "set_code": "CLB",
+   "set_name": "Commander Legends: Battle for Baldur's Gate",
+   "collector_number": "431",
+   "rarity": "rare",
+   "colors": "URG",
+   "type_line": "Legendary Creature — Dragon Spirit",
+   "image": "https://cards.scryfall.io/normal/front/9/6/96f0daf2-36c5-4b3e-ab81-7317682a406b.jpg?1783922623",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1399,
+   "price_cents": 649,
    "currency": "USD"
   },
   {
@@ -1684,7 +1786,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 999,
+   "price_cents": 1099,
    "currency": "USD"
   },
   {
@@ -1705,20 +1807,37 @@
    "currency": "USD"
   },
   {
-   "name": "Mizzix of the Izmagnus",
-   "set_code": "PJ21",
-   "set_name": "Judge Gift Cards 2021",
-   "collector_number": "8",
-   "rarity": "mythic",
-   "colors": "UR",
-   "type_line": "Legendary Creature — Goblin Wizard",
-   "image": "https://cards.scryfall.io/normal/front/e/d/edd5eedf-4065-4ed0-805a-de47e5d98ac9.jpg?1783924567",
+   "name": "Mirrormade",
+   "set_code": "ELD",
+   "set_name": "Throne of Eldraine",
+   "collector_number": "347",
+   "rarity": "rare",
+   "colors": "U",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/2/3/236b40cd-c359-41cc-b530-d7d6fbbe33bf.jpg?1783932540",
    "finish": "foil",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 749,
+   "price_cents": 10999,
+   "currency": "USD"
+  },
+  {
+   "name": "Misty Rainforest",
+   "set_code": "SLU",
+   "set_name": "Secret Lair: Ultimate Edition",
+   "collector_number": "5",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/8/e/8ed80db2-b30d-4306-8d9f-a43cd77d37e3.jpg?1783930768",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 4999,
    "currency": "USD"
   },
   {
@@ -1735,7 +1854,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1599,
+   "price_cents": 1799,
    "currency": "USD"
   },
   {
@@ -1769,7 +1888,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2399,
+   "price_cents": 2499,
+   "currency": "USD"
+  },
+  {
+   "name": "Mystical Tutor",
+   "set_code": "SLD",
+   "set_name": "Secret Lair Drop",
+   "collector_number": "334",
+   "rarity": "rare",
+   "colors": "U",
+   "type_line": "Instant",
+   "image": "https://cards.scryfall.io/normal/front/f/0/f0095386-6e4d-432f-a5ac-7407ffaf7938.jpg?1783924581",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 5499,
    "currency": "USD"
   },
   {
@@ -1803,6 +1939,40 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
+   "price_cents": 549,
+   "currency": "USD"
+  },
+  {
+   "name": "Nezumi Bone-Reader",
+   "set_code": "CHK",
+   "set_name": "Champions of Kamigawa",
+   "collector_number": "127",
+   "rarity": "uncommon",
+   "colors": "B",
+   "type_line": "Creature — Rat Shaman",
+   "image": "https://cards.scryfall.io/normal/front/c/0/c0f27ff7-c7e4-4099-b3ac-6560c6ccba41.jpg?1783944311",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 599,
+   "currency": "USD"
+  },
+  {
+   "name": "Notion Thief",
+   "set_code": "A25",
+   "set_name": "Masters 25",
+   "collector_number": "211",
+   "rarity": "rare",
+   "colors": "UB",
+   "type_line": "Creature — Human Rogue",
+   "image": "https://cards.scryfall.io/normal/front/b/e/be530d89-6735-4bd3-9369-22432fe6affb.jpg?1783935112",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
    "price_cents": 499,
    "currency": "USD"
   },
@@ -1820,7 +1990,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 17999,
+   "price_cents": 19999,
    "currency": "USD"
   },
   {
@@ -1841,54 +2011,20 @@
    "currency": "USD"
   },
   {
-   "name": "Oblivion Ring",
-   "set_code": "F09",
-   "set_name": "Friday Night Magic 2009",
-   "collector_number": "11",
+   "name": "Panharmonicon",
+   "set_code": "2X2",
+   "set_name": "Double Masters 2022",
+   "collector_number": "310",
    "rarity": "rare",
-   "colors": "W",
-   "type_line": "Enchantment",
-   "image": "https://cards.scryfall.io/normal/front/4/9/49577949-b721-40e1-9190-643c5e01b2b5.jpg?1783942503",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 799,
-   "currency": "USD"
-  },
-  {
-   "name": "Ophiomancer",
-   "set_code": "CC2",
-   "set_name": "Commander Collection: Black",
-   "collector_number": "3",
-   "rarity": "rare",
-   "colors": "B",
-   "type_line": "Creature — Human Shaman",
-   "image": "https://cards.scryfall.io/normal/front/0/e/0ef8d3a2-5c6b-41e2-aa7d-81e4a5d04421.jpg?1783924136",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 999,
-   "currency": "USD"
-  },
-  {
-   "name": "Oppression",
-   "set_code": "USG",
-   "set_name": "Urza's Saga",
-   "collector_number": "143",
-   "rarity": "rare",
-   "colors": "B",
-   "type_line": "Enchantment",
-   "image": "https://cards.scryfall.io/normal/front/8/8/8838e751-b206-4052-9263-a67b8fea05cc.jpg?1783946342",
+   "colors": "",
+   "type_line": "Artifact",
+   "image": "https://cards.scryfall.io/normal/front/9/9/998d0cc8-ca2a-41c3-ab65-d05c26ab8278.jpg?1783921789",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 799,
+   "price_cents": 899,
    "currency": "USD"
   },
   {
@@ -1905,7 +2041,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2799,
+   "price_cents": 2499,
+   "currency": "USD"
+  },
+  {
+   "name": "Past in Flames",
+   "set_code": "MM3",
+   "set_name": "Modern Masters 2017",
+   "collector_number": "105",
+   "rarity": "mythic",
+   "colors": "R",
+   "type_line": "Sorcery",
+   "image": "https://cards.scryfall.io/normal/front/2/b/2b7472f4-37b0-439f-b4ac-80706d40d191.jpg?1783936642",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 499,
    "currency": "USD"
   },
   {
@@ -1956,7 +2109,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 2,
-   "price_cents": 1199,
+   "price_cents": 1299,
    "currency": "USD"
   },
   {
@@ -1973,7 +2126,41 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 7999,
+   "price_cents": 8499,
+   "currency": "USD"
+  },
+  {
+   "name": "Phyrexian Tower",
+   "set_code": "JMP",
+   "set_name": "Jumpstart",
+   "collector_number": "493",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Legendary Land",
+   "image": "https://cards.scryfall.io/normal/front/0/5/05b2cc68-1d20-421f-9800-af0996071554.jpg?1783930327",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 3999,
+   "currency": "USD"
+  },
+  {
+   "name": "Planar Void",
+   "set_code": "USG",
+   "set_name": "Urza's Saga",
+   "collector_number": "149",
+   "rarity": "uncommon",
+   "colors": "B",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/b/0/b035c718-ac11-4c97-a9bb-0cd88dc71904.jpg?1783946340",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 549,
    "currency": "USD"
   },
   {
@@ -1990,7 +2177,41 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3499,
+   "price_cents": 3999,
+   "currency": "USD"
+  },
+  {
+   "name": "Polyraptor",
+   "set_code": "RIX",
+   "set_name": "Rivals of Ixalan",
+   "collector_number": "144",
+   "rarity": "mythic",
+   "colors": "G",
+   "type_line": "Creature — Dinosaur",
+   "image": "https://cards.scryfall.io/normal/front/f/8/f8965a3a-93fe-4021-a665-b6013bdc86f7.jpg?1783935282",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 1999,
+   "currency": "USD"
+  },
+  {
+   "name": "Ponder",
+   "set_code": "SLD",
+   "set_name": "Secret Lair Drop",
+   "collector_number": "245",
+   "rarity": "rare",
+   "colors": "U",
+   "type_line": "Sorcery",
+   "image": "https://cards.scryfall.io/normal/front/8/4/84d02bf4-eefd-4916-ab5a-cc16b3e6a186.jpg?1783927981",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 999,
    "currency": "USD"
   },
   {
@@ -2024,7 +2245,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 4799,
+   "price_cents": 4499,
    "currency": "USD"
   },
   {
@@ -2041,7 +2262,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 699,
+   "price_cents": 799,
+   "currency": "USD"
+  },
+  {
+   "name": "Propaganda",
+   "set_code": "C13",
+   "set_name": "Commander 2013",
+   "collector_number": "53",
+   "rarity": "uncommon",
+   "colors": "U",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/5/b/5bb7c8eb-6286-4fb9-a52e-f61930dc0217.jpg?1783939681",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 549,
    "currency": "USD"
   },
   {
@@ -2058,24 +2296,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 799,
+   "price_cents": 899,
    "currency": "USD"
   },
   {
-   "name": "Reanimate",
-   "set_code": "CC2",
-   "set_name": "Commander Collection: Black",
-   "collector_number": "5",
-   "rarity": "rare",
+   "name": "Rain of Filth",
+   "set_code": "USG",
+   "set_name": "Urza's Saga",
+   "collector_number": "151",
+   "rarity": "uncommon",
    "colors": "B",
-   "type_line": "Sorcery",
-   "image": "https://cards.scryfall.io/normal/front/d/2/d27c6aaa-289e-451e-8fde-97a044c53fc4.jpg?1783924135",
-   "finish": "foil",
+   "type_line": "Instant",
+   "image": "https://cards.scryfall.io/normal/front/1/c/1cf07d5a-6618-48e2-a9f0-669b75bb6e85.jpg?1783946340",
+   "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2799,
+   "price_cents": 849,
    "currency": "USD"
   },
   {
@@ -2092,7 +2330,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2399,
+   "price_cents": 2499,
    "currency": "USD"
   },
   {
@@ -2104,6 +2342,23 @@
    "colors": "B",
    "type_line": "Creature — Zombie",
    "image": "https://cards.scryfall.io/normal/front/2/a/2a0d7998-2f3d-43b8-a0be-6ff7e5c83223.jpg?1783937766",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 2799,
+   "currency": "USD"
+  },
+  {
+   "name": "Reset",
+   "set_code": "LEG",
+   "set_name": "Legends",
+   "collector_number": "73",
+   "rarity": "uncommon",
+   "colors": "U",
+   "type_line": "Instant",
+   "image": "https://cards.scryfall.io/normal/front/1/c/1c829d83-d5b8-4be7-80f7-55b42f52b309.jpg?1783948073",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
@@ -2127,6 +2382,40 @@
    "language": "inglés",
    "quantity": 1,
    "price_cents": 34999,
+   "currency": "USD"
+  },
+  {
+   "name": "Rhystic Study",
+   "set_code": "PCY",
+   "set_name": "Prophecy",
+   "collector_number": "45",
+   "rarity": "common",
+   "colors": "U",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/3/3/3394cefd-a3c6-4917-8f46-234e441ecfb6.jpg?1783945789",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 8999,
+   "currency": "USD"
+  },
+  {
+   "name": "Scalding Tarn",
+   "set_code": "SLU",
+   "set_name": "Secret Lair: Ultimate Edition",
+   "collector_number": "2",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/9/f/9f10f026-eba0-4e33-b465-f3a852402718.jpg?1783930769",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 4999,
    "currency": "USD"
   },
   {
@@ -2160,7 +2449,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 6499,
+   "price_cents": 5999,
    "currency": "USD"
   },
   {
@@ -2177,7 +2466,58 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 999,
+   "price_cents": 1099,
+   "currency": "USD"
+  },
+  {
+   "name": "Sen Triplets",
+   "set_code": "2XM",
+   "set_name": "Double Masters",
+   "collector_number": "218",
+   "rarity": "mythic",
+   "colors": "WUB",
+   "type_line": "Legendary Artifact Creature — Human Wizard",
+   "image": "https://cards.scryfall.io/normal/front/1/3/13ac5292-9817-4f5d-b3fa-611f9ba44443.jpg?1783930126",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 949,
+   "currency": "USD"
+  },
+  {
+   "name": "Sensei's Divining Top",
+   "set_code": "EMA",
+   "set_name": "Eternal Masters",
+   "collector_number": "232",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Artifact",
+   "image": "https://cards.scryfall.io/normal/front/8/3/83c01c91-ea01-46c7-b94c-97777b968459.jpg?1783937541",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 3,
+   "price_cents": 4299,
+   "currency": "USD"
+  },
+  {
+   "name": "Shadowgrange Archfiend",
+   "set_code": "VOC",
+   "set_name": "Crimson Vow Commander",
+   "collector_number": "60",
+   "rarity": "rare",
+   "colors": "B",
+   "type_line": "Creature — Demon",
+   "image": "https://cards.scryfall.io/normal/front/5/9/598bf482-99ce-4b39-a969-7685752382ed.jpg?1783924985",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 1099,
    "currency": "USD"
   },
   {
@@ -2194,7 +2534,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3999,
+   "price_cents": 4299,
    "currency": "USD"
   },
   {
@@ -2211,7 +2551,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 599,
+   "price_cents": 649,
    "currency": "USD"
   },
   {
@@ -2228,7 +2568,7 @@
    "condition_label": "NM",
    "language": "phyrexiano",
    "quantity": 1,
-   "price_cents": 2199,
+   "price_cents": 2299,
    "currency": "USD"
   },
   {
@@ -2262,7 +2602,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3299,
+   "price_cents": 3499,
    "currency": "USD"
   },
   {
@@ -2279,7 +2619,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 5499,
+   "price_cents": 5799,
+   "currency": "USD"
+  },
+  {
+   "name": "Smothering Tithe",
+   "set_code": "CMM",
+   "set_name": "Commander Masters",
+   "collector_number": "57",
+   "rarity": "mythic",
+   "colors": "W",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 7999,
    "currency": "USD"
   },
   {
@@ -2296,7 +2653,41 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 10999,
+   "price_cents": 11999,
+   "currency": "USD"
+  },
+  {
+   "name": "Snapcaster Mage",
+   "set_code": "PPRO",
+   "set_name": "Pro Tour Promos",
+   "collector_number": "2016",
+   "rarity": "mythic",
+   "colors": "U",
+   "type_line": "Creature — Human Wizard",
+   "image": "https://cards.scryfall.io/normal/front/b/e/befab3d3-87ce-4b55-a6c9-51db8dd41f71.jpg?1783937935",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 3499,
+   "currency": "USD"
+  },
+  {
+   "name": "Sol Ring",
+   "set_code": "PF19",
+   "set_name": "MagicFest 2019",
+   "collector_number": "7",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Artifact",
+   "image": "https://cards.scryfall.io/normal/front/e/5/e5ba8c01-b6f5-486d-b300-cbae2c2b5edf.jpg?1783933729",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 899,
    "currency": "USD"
   },
   {
@@ -2313,7 +2704,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 549,
+   "price_cents": 649,
    "currency": "USD"
   },
   {
@@ -2364,7 +2755,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 499,
+   "price_cents": 599,
    "currency": "USD"
   },
   {
@@ -2381,7 +2772,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 7499,
+   "price_cents": 7999,
    "currency": "USD"
   },
   {
@@ -2402,6 +2793,23 @@
    "currency": "USD"
   },
   {
+   "name": "Sunken Hollow",
+   "set_code": "EXP",
+   "set_name": "Zendikar Expeditions",
+   "collector_number": "2",
+   "rarity": "mythic",
+   "colors": "",
+   "type_line": "Land — Island Swamp",
+   "image": "https://cards.scryfall.io/normal/front/6/d/6d93da43-cc05-4542-b4cb-d27ebcb79012.jpg?1783938160",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 2099,
+   "currency": "USD"
+  },
+  {
    "name": "Sunken Ruins",
    "set_code": "EXP",
    "set_name": "Zendikar Expeditions",
@@ -2415,7 +2823,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 7499,
+   "price_cents": 6999,
    "currency": "USD"
   },
   {
@@ -2432,7 +2840,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 2,
-   "price_cents": 11999,
+   "price_cents": 12999,
+   "currency": "USD"
+  },
+  {
+   "name": "Swamp",
+   "set_code": "UST",
+   "set_name": "Unstable",
+   "collector_number": "214",
+   "rarity": "common",
+   "colors": "",
+   "type_line": "Basic Land — Swamp",
+   "image": "https://cards.scryfall.io/normal/front/f/1/f108b0fb-420a-422d-ae85-9a99c0f73169.jpg?1783935360",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 17,
+   "price_cents": 599,
    "currency": "USD"
   },
   {
@@ -2449,7 +2874,41 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3299,
+   "price_cents": 3499,
+   "currency": "USD"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "set_code": "SLD",
+   "set_name": "Secret Lair Drop",
+   "collector_number": "606",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Artifact — Equipment",
+   "image": "https://cards.scryfall.io/normal/front/4/7/47803242-f744-445b-b645-e6e72b741589.jpg?1783926539",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 3799,
+   "currency": "USD"
+  },
+  {
+   "name": "Sword of the Animist",
+   "set_code": "ORI",
+   "set_name": "Magic Origins",
+   "collector_number": "240",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Legendary Artifact — Equipment",
+   "image": "https://cards.scryfall.io/normal/front/f/3/f3687c36-c0ae-4dba-9379-b420236bf529.jpg?1783938307",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 749,
    "currency": "USD"
   },
   {
@@ -2470,6 +2929,23 @@
    "currency": "USD"
   },
   {
+   "name": "Sylvan Library",
+   "set_code": "CC1",
+   "set_name": "Commander Collection: Green",
+   "collector_number": "5",
+   "rarity": "rare",
+   "colors": "G",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/7/a/7a483778-b88b-473f-9217-7583e69b3e70.jpg?1783928560",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 3999,
+   "currency": "USD"
+  },
+  {
    "name": "Sylvan Tutor",
    "set_code": "J20",
    "set_name": "Judge Gift Cards 2020",
@@ -2487,6 +2963,23 @@
    "currency": "USD"
   },
   {
+   "name": "Takenuma, Abandoned Mire",
+   "set_code": "NEO",
+   "set_name": "Kamigawa: Neon Dynasty",
+   "collector_number": "416",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Legendary Land",
+   "image": "https://cards.scryfall.io/normal/front/7/b/7bc98705-77c2-47b6-b41c-3e41578700e8.jpg?1783923759",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 4999,
+   "currency": "USD"
+  },
+  {
    "name": "Teferi's Protection",
    "set_code": "STA",
    "set_name": "Strixhaven Mystical Archive",
@@ -2500,7 +2993,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 8999,
+   "price_cents": 9499,
    "currency": "USD"
   },
   {
@@ -2518,23 +3011,6 @@
    "language": "inglés",
    "quantity": 1,
    "price_cents": 649,
-   "currency": "USD"
-  },
-  {
-   "name": "Terrain Generator",
-   "set_code": "NEM",
-   "set_name": "Nemesis",
-   "collector_number": "143",
-   "rarity": "uncommon",
-   "colors": "",
-   "type_line": "Land",
-   "image": "https://cards.scryfall.io/normal/front/e/6/e6fe66a2-8e70-414f-bedb-8f1f85f1d2d9.jpg?1783945806",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 499,
    "currency": "USD"
   },
   {
@@ -2585,7 +3061,24 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 499,
+   "price_cents": 549,
+   "currency": "USD"
+  },
+  {
+   "name": "The Meathook Massacre",
+   "set_code": "MID",
+   "set_name": "Innistrad: Midnight Hunt",
+   "collector_number": "348",
+   "rarity": "mythic",
+   "colors": "B",
+   "type_line": "Legendary Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/5/2/52593d64-182f-45ff-82c6-fb7649d36736.jpg?1783925496",
+   "finish": "foil",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 4999,
    "currency": "USD"
   },
   {
@@ -2602,24 +3095,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 7499,
-   "currency": "USD"
-  },
-  {
-   "name": "The Reality Chip",
-   "set_code": "NEO",
-   "set_name": "Kamigawa: Neon Dynasty",
-   "collector_number": "374",
-   "rarity": "rare",
-   "colors": "U",
-   "type_line": "Legendary Artifact Creature — Equipment Jellyfish",
-   "image": "https://cards.scryfall.io/normal/front/b/8/b8fb5ee3-97af-40c1-a8de-a2a62afd418d.jpg?1783923776",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 1999,
+   "price_cents": 7999,
    "currency": "USD"
   },
   {
@@ -2670,7 +3146,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 649,
+   "price_cents": 799,
    "currency": "USD"
   },
   {
@@ -2721,7 +3197,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2399,
+   "price_cents": 2299,
    "currency": "USD"
   },
   {
@@ -2738,7 +3214,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 4799,
+   "price_cents": 4999,
    "currency": "USD"
   },
   {
@@ -2772,58 +3248,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 4999,
-   "currency": "USD"
-  },
-  {
-   "name": "Training Grounds",
-   "set_code": "P22",
-   "set_name": "Judge Gift Cards 2022",
-   "collector_number": "6",
-   "rarity": "rare",
-   "colors": "U",
-   "type_line": "Enchantment",
-   "image": "https://cards.scryfall.io/normal/front/9/6/969a8b6d-3186-497f-87ae-68c21d06e2a2.jpg?1783921616",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 2999,
-   "currency": "USD"
-  },
-  {
-   "name": "Underworld Dreams",
-   "set_code": "10E",
-   "set_name": "Tenth Edition",
-   "collector_number": "184",
-   "rarity": "rare",
-   "colors": "B",
-   "type_line": "Enchantment",
-   "image": "https://cards.scryfall.io/normal/front/6/e/6e212d55-c98d-4df6-ab5a-389f38099070.jpg?1783943025",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 499,
-   "currency": "USD"
-  },
-  {
-   "name": "Unholy Grotto",
-   "set_code": "ONS",
-   "set_name": "Onslaught",
-   "collector_number": "327",
-   "rarity": "rare",
-   "colors": "",
-   "type_line": "Land",
-   "image": "https://cards.scryfall.io/normal/front/5/2/52f464a9-586c-4cf3-894b-b407c9f4dcb8.jpg?1783945026",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 899,
+   "price_cents": 4799,
    "currency": "USD"
   },
   {
@@ -2874,24 +3299,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 3299,
-   "currency": "USD"
-  },
-  {
-   "name": "Urza's Mine",
-   "set_code": "2XM",
-   "set_name": "Double Masters",
-   "collector_number": "370",
-   "rarity": "rare",
-   "colors": "",
-   "type_line": "Land — Urza's Mine",
-   "image": "https://cards.scryfall.io/normal/front/5/4/546e0452-5304-41fa-9e3a-a3fa5a571315.jpg?1783930064",
-   "finish": "normal",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 2999,
+   "price_cents": 3499,
    "currency": "USD"
   },
   {
@@ -2908,7 +3316,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 9499,
+   "price_cents": 9999,
    "currency": "USD"
   },
   {
@@ -2946,71 +3354,37 @@
    "currency": "USD"
   },
   {
-   "name": "Venser's Journal",
-   "set_code": "C16",
-   "set_name": "Commander 2016",
-   "collector_number": "279",
+   "name": "Verdant Catacombs",
+   "set_code": "SLU",
+   "set_name": "Secret Lair: Ultimate Edition",
+   "collector_number": "3",
    "rarity": "rare",
    "colors": "",
-   "type_line": "Artifact — Book",
-   "image": "https://cards.scryfall.io/normal/front/7/c/7cf33db9-6e34-4772-a533-ef09b4066e54.jpg?1783937031",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/3/9/397470c4-7f02-44ee-a18f-00bd950844d4.jpg?1783930769",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1099,
+   "price_cents": 4799,
    "currency": "USD"
   },
   {
-   "name": "Vindicate",
-   "set_code": "MP2",
-   "set_name": "Amonkhet Invocations",
-   "collector_number": "30",
-   "rarity": "special",
-   "colors": "WB",
-   "type_line": "Sorcery",
-   "image": "https://cards.scryfall.io/normal/front/9/7/97aeb745-5b98-4240-a1a8-861c06d616cc.jpg?1783936425",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 4299,
-   "currency": "USD"
-  },
-  {
-   "name": "Visions of Beyond",
-   "set_code": "UMA",
-   "set_name": "Ultimate Masters",
-   "collector_number": "81",
+   "name": "Waste Not",
+   "set_code": "M15",
+   "set_name": "Magic 2015",
+   "collector_number": "122",
    "rarity": "rare",
-   "colors": "U",
-   "type_line": "Instant",
-   "image": "https://cards.scryfall.io/normal/front/f/0/f0b97772-9490-4db3-b4dd-a87d973680a5.jpg?1783933831",
+   "colors": "B",
+   "type_line": "Enchantment",
+   "image": "https://cards.scryfall.io/normal/front/2/4/241d8f7d-3981-47c1-b7b8-748277fa452f.jpg?1783939178",
    "finish": "normal",
    "condition": "near_mint",
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 699,
-   "currency": "USD"
-  },
-  {
-   "name": "Watery Grave",
-   "set_code": "EXP",
-   "set_name": "Zendikar Expeditions",
-   "collector_number": "7",
-   "rarity": "mythic",
-   "colors": "",
-   "type_line": "Land — Island Swamp",
-   "image": "https://cards.scryfall.io/normal/front/a/f/af6d2e24-9467-4aa6-8841-7716d051edf7.jpg?1783938159",
-   "finish": "foil",
-   "condition": "near_mint",
-   "condition_label": "NM",
-   "language": "inglés",
-   "quantity": 1,
-   "price_cents": 15999,
+   "price_cents": 999,
    "currency": "USD"
   },
   {
@@ -3027,7 +3401,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1999,
+   "price_cents": 1899,
    "currency": "USD"
   },
   {
@@ -3048,6 +3422,40 @@
    "currency": "USD"
   },
   {
+   "name": "Windswept Heath",
+   "set_code": "KTK",
+   "set_name": "Khans of Tarkir",
+   "collector_number": "248",
+   "rarity": "rare",
+   "colors": "",
+   "type_line": "Land",
+   "image": "https://cards.scryfall.io/normal/front/e/7/e7b28650-cddc-4878-b1d1-b5a764f4df49.jpg?1783939042",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 2099,
+   "currency": "USD"
+  },
+  {
+   "name": "Wonder",
+   "set_code": "JUD",
+   "set_name": "Judgment",
+   "collector_number": "54",
+   "rarity": "uncommon",
+   "colors": "U",
+   "type_line": "Creature — Incarnation",
+   "image": "https://cards.scryfall.io/normal/front/4/4/44670666-9028-4b4a-a5af-a3bf35fc6a21.jpg?1783945126",
+   "finish": "normal",
+   "condition": "near_mint",
+   "condition_label": "NM",
+   "language": "inglés",
+   "quantity": 1,
+   "price_cents": 599,
+   "currency": "USD"
+  },
+  {
    "name": "Wooded Bastion",
    "set_code": "2XM",
    "set_name": "Double Masters",
@@ -3061,7 +3469,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 2199,
+   "price_cents": 2099,
    "currency": "USD"
   },
   {
@@ -3078,7 +3486,7 @@
    "condition_label": "NM",
    "language": "inglés",
    "quantity": 1,
-   "price_cents": 1099,
+   "price_cents": 1199,
    "currency": "USD"
   },
   {
